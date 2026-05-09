@@ -44,27 +44,27 @@ and two types:
 
 ## Dormant
 
-* 2024-06-13 [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
+* 2024-06-13 [EM-DOSBox hpvb](https://github.com/hpvb/em-dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/hpvb/em-dosbox?style=social) - fork of dreamlayers EM-DOSBox with [elements from Staging](https://github.com/dreamlayers/em-dosbox/issues/68#issuecomment-2166643128)
 * 2024-07-02 [Win31DOSBox](https://mendelson.org/win31dosbox.html) - DOSBox-X fork customized for use with Windows 3.1x (author recommends using winevdm instead)
-* 2024-10-12 [jDosbox GitHub](https://github.com/Tennessene/jDOSBox) - Rewrite in Java
+* 2024-10-12 [jDosbox GitHub](https://github.com/Tennessene/jDOSBox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/Tennessene/jDOSBox?style=social) - Rewrite in Java
 
 ## Dead
 
-* 2023 [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) - heavily used by Internet Archive, [abandoned](https://github.com/dreamlayers/em-dosbox/issues/68)
-* 2021 [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox)) - fork of EM-DOSBox
-* 2022 [dosboxrm](https://github.com/jrdennisoss/dosboxrm) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
-* 2020 [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging) - early Staging fork, branch of DOSBox 0.74-3 with OpenGL shader support, MT-32 and removed legacy functionality
-* 2023 [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect) - DOSBox mod with integer scaling, savestates and VSYNC, archived, author recommends using DOSBox-X
-* 2019 [duganchen/dosbox](https://github.com/duganchen/dosbox) - fork of DOSBox r4250 enhanced with FluidSynth and OpenGL3 shaders
-* 2020 [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
-* 2021 [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) - Maintenance fork, updated against SVN r-4301
-* 2019 [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) - port implementing OpenGL ES (!)
-* 2022 [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) - very notable fork
-* 2017 [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) - SDL2 + some additional Android work
-* 2019 [waltervn/dosbox](https://github.com/waltervn/dosbox) - opl3fpga support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps) , [opl3_fpga](https://github.com/gtaylormb/opl3_fpga)
-* 2021 [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) "idados debugger plugin"
-* 2015 [gururise/dosbox](https://github.com/gururise/dosbox) - source dump of DosBox Turbo
-* 2019 [DebugDOSBox](https://github.com/Patedam/DebugDosBox) - build that replaces the debugger UI using the ImGui framework and gl3w.
+* 2023 [EM-DOSBox / DOSBox ported to Emscripten](https://github.com/dreamlayers/em-dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/dreamlayers/em-dosbox?style=social) - heavily used by Internet Archive, [abandoned](https://github.com/dreamlayers/em-dosbox/issues/68)
+* 2021 [Rewarp](https://rewarp.app/) ([GitHub](https://github.com/tomas/em-dosbox)) ![Commit Activity](https://img.shields.io/github/commit-activity/y/tomas/em-dosbox?style=social) - fork of EM-DOSBox
+* 2022 [dosboxrm](https://github.com/jrdennisoss/dosboxrm) ![Commit Activity](https://img.shields.io/github/commit-activity/y/jrdennisoss/dosboxrm?style=social) - ReelMagic Fork of DOSBox (this feature is now supported by DOSBox Staging)
+* 2020 [GLDosbox](https://github.com/BasFaggingerAuer/dosbox-staging) ![Commit Activity](https://img.shields.io/github/commit-activity/y/BasFaggingerAuer/dosbox-staging?style=social) - early Staging fork, branch of DOSBox 0.74-3 with OpenGL shader support, MT-32 and removed legacy functionality
+* 2023 [bladeSk/DOSBox-pixel-perfect](https://github.com/bladeSk/DOSBox-pixel-perfect) ![Commit Activity](https://img.shields.io/github/commit-activity/y/bladeSk/DOSBox-pixel-perfect?style=social) - DOSBox mod with integer scaling, savestates and VSYNC, archived, author recommends using DOSBox-X
+* 2019 [duganchen/dosbox](https://github.com/duganchen/dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/duganchen/dosbox?style=social) - fork of DOSBox r4250 enhanced with FluidSynth and OpenGL3 shaders
+* 2020 [pierrelouys/dosbox_psp](https://github.com/pierrelouys/dosbox_psp) ![Commit Activity](https://img.shields.io/github/commit-activity/y/pierrelouys/dosbox_psp?style=social) - recovered source code of PSP DOSBox. PSP uses MIPS32 processor.
+* 2021 [retro100/dosbox-wii](https://github.com/retro100/dosbox-wii) ![Commit Activity](https://img.shields.io/github/commit-activity/y/retro100/dosbox-wii?style=social) - Maintenance fork, updated against SVN r-4301
+* 2019 [aqualung99/dosbox-0.74-ES](https://github.com/aqualung99/dosbox-0.74-ES) ![Commit Activity](https://img.shields.io/github/commit-activity/y/aqualung99/dosbox-0.74-ES?style=social) - port implementing OpenGL ES (!)
+* 2022 [DOSBox Daum](http://ykhwong.x-y.net/) ([GitHub](https://github.com/ykhwong/dosbox-svn-daum)) ![Commit Activity](https://img.shields.io/github/commit-activity/y/ykhwong/dosbox-svn-daum?style=social) - very notable fork
+* 2017 [DOSBox SDL2](https://github.com/meesokim/dosbox-sdl2) ![Commit Activity](https://img.shields.io/github/commit-activity/y/meesokim/dosbox-sdl2?style=social) - SDL2 + some additional Android work
+* 2019 [waltervn/dosbox](https://github.com/waltervn/dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/waltervn/dosbox?style=social) - opl3fpga support; relevant repos: [opl3_fpga-apps](https://github.com/waltervn/opl3_fpga-apps) ![Commit Activity](https://img.shields.io/github/commit-activity/y/waltervn/opl3_fpga-apps?style=social), [opl3_fpga](https://github.com/gtaylormb/opl3_fpga) ![Commit Activity](https://img.shields.io/github/commit-activity/y/gtaylormb/opl3_fpga?style=social)
+* 2021 [DOSBOX+IDA](https://github.com/lab313ru/idados_dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/lab313ru/idados_dosbox?style=social) - "idados debugger plugin"
+* 2015 [gururise/dosbox](https://github.com/gururise/dosbox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/gururise/dosbox?style=social) - source dump of DosBox Turbo
+* 2019 [DebugDOSBox](https://github.com/Patedam/DebugDosBox) ![Commit Activity](https://img.shields.io/github/commit-activity/y/Patedam/DebugDosBox?style=social) - build that replaces the debugger UI using the ImGui framework and gl3w.
 * 2020 [DOSBox](http://www.os4depot.net/?function=showfile&file=emulation/computer/dosbox.lha) - AmigaOS 4.0 port
 * 2021 [DOSBox/2](http://www.joschs-robotics.de/dosbox/dosbox.html) - OS/2 port, author contributed similar changes to DOSBox-X as well
 * 2019 [dbDOSv™](https://dbdos.com/) - versions 1-7 were based on DOSBox, then switched to vDosPlus ([source](https://www.vdos.info/reviews_links.html)); no source code, no releases since 2019
