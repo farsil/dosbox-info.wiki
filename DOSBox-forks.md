@@ -14,8 +14,8 @@ and two types:
 
 ## Active
 
-   *  [DOSBox Staging](https://web.archive.org/web/20260213091301/https://www.dosbox-staging.org/) ([GitHub](https://web.archive.org/web/20260213091301/https://github.com/dosbox-staging/dosbox-staging))
-*     [DOSBox-X](https://web.archive.org/web/20260213091301/https://dosbox-x.com/) ([GitHub](https://web.archive.org/web/20260213091301/https://github.com/joncampbell123/dosbox-x))
+* [DOSBox Staging](https://www.dosbox-staging.org/) ([GitHub](https://github.com/dosbox-staging/dosbox-staging)) ![Commit Activity](https://img.shields.io/github/commit-activity/y/dosbox-staging/dosbox-staging?style=social)
+* [DOSBox-X](https://dosbox-x.com/) ([GitHub](https://github.com/joncampbell123/dosbox-x)) ![Commit Activity](https://img.shields.io/github/commit-activity/y/joncampbell123/dosbox-x?style=social)
 *     [DOSBox Pure](https://web.archive.org/web/20260213091301/https://github.com/schellingb/dosbox-pure) - schellingb's RetroArch core
 *     [js-dos](https://web.archive.org/web/20260213091301/https://github.com/caiiiycuk/js-dos) - WebAssembly and pure JS versions of DOSBox and DOSBox-X
 *     [DOSVAXJ3](https://web.archive.org/web/20260213091301/https://www.nanshiki.co.jp/software/dosvaxj3.html) ([Github](https://web.archive.org/web/20260213091301/https://github.com/nanshiki/DOSVAXJ3) , [Github SDL](https://web.archive.org/web/20260213091301/https://github.com/nanshiki/SDL-IM-plus) ) - Japanese systems, derivative of DOSVAX, most of the DOSVAX/J3 additions are also ported to DOSBox-X (list of [differences](https://web.archive.org/web/20260213091301/https://www.nanshiki.co.jp/software/dosboxdiff.html)).
