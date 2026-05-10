@@ -21,7 +21,7 @@ The Elder Scrolls: Arena (TESA) uses both keyboard and mouse controls together. 
 
 ESC = Setup menu
 
-F1 = Character / Equipment Sheet (After launching this menu, left-click the Next Page button on page 1 to equip your character and use items).
+F1 = Character / Equipment Sheet (After launching this menu, left-click the `Next Page` button on page 1 to equip your character and use items).
 
 F8 = Compass on/off toggle
 
@@ -101,9 +101,9 @@ When your mouse cursor is X-shaped and you click the right mouse button on a mon
 
 ##### Mouse In Character / Equipment Sheet
 
-Press either F1 or left-click on your character's face to open the Character / Equipment Sheet.
+Press either `F1` or left-click on your character's face to open the Character / Equipment Sheet.
 
-The In-Game Character / Equipment Sheet shows your character's stats on page 1 and your inventory of weapons, armor, and items on page 2. On page 1, press the Next Page button to go to page 2 in order to view your inventory to be able to equip your character and use items.
+The In-Game Character / Equipment Sheet shows your character's stats on page 1 and your inventory of weapons, armor, and items on page 2. On page 1, press the `Next Page` button to go to page 2 in order to view your inventory to be able to equip your character and use items.
 
 Left click equips the item if your character class can use it.
 
