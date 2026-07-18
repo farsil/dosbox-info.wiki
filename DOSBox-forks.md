@@ -20,6 +20,7 @@ and two types:
 * [js-dos](https://github.com/caiiiycuk/js-dos) ![Commit Activity](https://img.shields.io/github/commit-activity/y/caiiiycuk/js-dos?style=social) - WebAssembly and pure JS versions of DOSBox and DOSBox-X
 * **[DOSVAXJ3](https://www.nanshiki.co.jp/software/dosvaxj3.html)** ([Github](https://github.com/nanshiki/DOSVAXJ3) ![Commit Activity](https://img.shields.io/github/commit-activity/y/nanshiki/DOSVAXJ3?style=social), [Github SDL](https://github.com/nanshiki/SDL-IM-plus) ![Commit Activity](https://img.shields.io/github/commit-activity/y/nanshiki/SDL-IM-plus?style=social)) - Japanese systems, derivative of DOSVAX, most of the DOSVAX/J3 additions are also ported to DOSBox-X (list of [differences](https://www.nanshiki.co.jp/software/dosboxdiff.html)).
 * [DOSee](https://github.com/bengarrett/DOSee) ![Commit Activity](https://img.shields.io/github/commit-activity/y/bengarrett/DOSee?style=social) - fork of Internet Archive [The Emularity](https://github.com/db48x/emularity) that uses EM-DOSBox JavaScript port of DOSBox. DOSee is considered feature complete. A fork is recommended for any new features.
+* [DosWasmX](https://github.com/nbarkhina/DosWasmX) ![Commit Activity](https://img.shields.io/github/commit-activity/y/nbarkhina/DosWasmX?style=social) - browser based emulator using DOSBox-X
 * [dosbox-core](https://github.com/realnc/dosbox-core) ![Commit Activity](https://img.shields.io/github/commit-activity/y/realnc/dosbox-core?style=social) - realnc's RetroArch core
 * [DOSBox Wii](https://github.com/dborth/dosbox-wii) ![Commit Activity](https://img.shields.io/github/commit-activity/y/dborth/dosbox-wii?style=social) - Nintendo Wii port
 * **[DOSVAX](http://radioc.web.fc2.com/soflib/dosvax/dosvax.htm)** ([Github](https://github.com/akmed772/dosvax)) ![Commit Activity](https://img.shields.io/github/commit-activity/y/akmed772/dosvax?style=social) - Japanese AX emulation, authors recommend using DOSVAXJ3
@@ -106,4 +107,5 @@ and two types:
 ## No status
 # See also
 
-Equivalent list(s) of old DOSBox wiki [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports), Vogons [discussion about forks](https://www.vogons.org/viewtopic.php?p=1191844#p1191844).
+- Equivalent list(s) of old DOSBox wiki [List of SVN Builds](https://www.dosbox.com/wiki/SVN_Builds#List_of_SVN_Builds) and [Unofficial ports](https://www.dosbox.com/wiki/Unofficial_ports), Vogons [discussion about forks](https://www.vogons.org/viewtopic.php?p=1191844#p1191844).
+- [DOSBox forks discussion](https://github.com/joncampbell123/dosbox-x/discussions/6230)
